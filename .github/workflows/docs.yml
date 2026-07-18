@@ -27,5 +27,4 @@ jobs:
         with:
           args: >-
             --no-progress
-            --exclude-mail
             "**/*.md"
