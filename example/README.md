@@ -55,7 +55,7 @@ Run from the repository root:
 python -m unittest discover -s example -p "test_*.py"
 ```
 
-Expected result:
+The output ends with:
 
 ```text
 Ran 3 tests

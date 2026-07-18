@@ -98,7 +98,7 @@ You can run it with:
 python -m unittest discover -s example -p "test_*.py"
 ```
 
-Expected output:
+The output ends with:
 
 ```text
 Ran 3 tests
