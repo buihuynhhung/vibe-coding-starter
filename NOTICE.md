@@ -2,7 +2,8 @@
 
 Vibe Coding Starter is a curated and substantially rewritten derivative of:
 
-- [buihuynhhung/vibe-coding-vie](https://github.com/buihuynhhung/vibe-coding-vie)
+- `buihuynhhung/vibe-coding-vie` (repository unavailable when this notice was
+  last verified)
 - [2025Emma/vibe-coding-cn](https://github.com/2025Emma/vibe-coding-cn)
 
 The source material is available under the MIT License. Its copyright notice
