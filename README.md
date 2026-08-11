@@ -1,10 +1,70 @@
 # Vibe Coding Starter
 
-A simple, tool-agnostic starter kit for building software with AI coding
-agents.
+[![Documentation](https://github.com/buihuynhhung/vibe-coding-starter/actions/workflows/docs.yml/badge.svg)](https://github.com/buihuynhhung/vibe-coding-starter/actions/workflows/docs.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+A practical, tool-agnostic starter kit for turning a software idea into a
+small, tested, reviewable change with an AI coding agent.
 
 Use it with Codex, Claude Code, Cursor, or another coding agent. You do not
 need a special model, framework, or prompt library.
+
+**Start here:** copy the project brief, define one bounded task, ask for a
+plan, implement the approved change, and verify it with evidence. The kit is
+for people who want a repeatable engineering loop—not a one-shot prompt that
+hopes an agent builds an entire app correctly.
+
+> If this kit makes an AI-assisted change easier to plan or review, consider
+> starring the repository to follow future updates.
+
+## Who this is for
+
+- Developers starting a new project with an AI coding agent.
+- Engineering leads who need changes to remain small and reviewable.
+- Teams that want prompts and handoff records grounded in repository evidence.
+- Learners who want a concrete workflow rather than a list of model-specific
+  tricks.
+
+## What you get
+
+- A project brief and task template that state facts, constraints, and
+  acceptance criteria.
+- Planning, implementation, debugging, and review prompts that work across
+  coding-agent tools.
+- A small end-to-end Python example with tests.
+- An `AGENTS.md` template for durable project instructions.
+
+## Quick start
+
+Clone or download the kit, then copy the three templates you need into the
+project where you want an agent to work:
+
+```bash
+git clone https://github.com/buihuynhhung/vibe-coding-starter.git
+cd vibe-coding-starter
+
+# Read and adapt these files for your own project.
+# templates/project-brief.md
+# templates/task.md
+# templates/AGENTS.md
+```
+
+Then follow the 15-minute loop below. To verify the included example from a
+clean checkout, run:
+
+```bash
+python -m unittest discover -s example -p "test_*.py"
+```
+
+## The workflow at a glance
+
+```text
+Goal → project context → bounded task → plan → small implementation
+     → tests and evidence → human review and handoff
+```
+
+Each arrow is intentional: skipping context, acceptance criteria, or review is
+where AI-assisted coding becomes unreliable.
 
 ## What is vibe coding?
 
